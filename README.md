@@ -1,5 +1,5 @@
 # 💫 About Me:
-Me<br><br>I’m a passionate **Full Stack & Android Developer** who enjoys turning ideas into practical and meaningful digital solutions. I love building applications that are **simple, user-friendly, efficient, and impactful**. With experience in **Java, Android Studio, PHP, MySQL, REST APIs, XAMPP, and API integration**, I enjoy connecting frontend, backend, and databases to create complete applications. I’m always eager to **learn new technologies, solve challenging problems, and improve my development skills** while creating solutions that make a real difference.<br><br>✨ **Code with Purpose. Build with Passion. Create with Impact.**
+<br><br>I’m a passionate **Full Stack & Android Developer** who enjoys turning ideas into practical and meaningful digital solutions. I love building applications that are **simple, user-friendly, efficient, and impactful**. With experience in **Java, Android Studio, PHP, MySQL, REST APIs, XAMPP, and API integration**, I enjoy connecting frontend, backend, and databases to create complete applications. I’m always eager to **learn new technologies, solve challenging problems, and improve my development skills** while creating solutions that make a real difference.<br><br>✨ **Code with Purpose. Build with Passion. Create with Impact.**
 
 
 ## 🌐 Socials:
